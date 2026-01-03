@@ -62,9 +62,27 @@ PowerShell is used for the following steps. I have tested Windows PowerShell
    Connect-AzAccount
    ```
 1. Ensure you have Bicep installed. [Install it if
-   needed](https://docs.microsoft.com/azure/azure-resource-manager/bicep/install). `az bicep install`
+   needed](https://docs.microsoft.com/azure/azure-resource-manager/bicep/install).
    ```
    bicep --version
+   ```
+1. Install Az storage container module is installed. [Install it if
+   needed](https://learn.microsoft.com/en-us/powershell/azure/install-azure-powershell)
+   ```powershell
+   Get-Command Get-AzStorageContainer
+   ```
+   If not:
+   ```powershell
+   Install-Module Az.Storage -Repository PSGallery -Force
+   ```
+1. Install Az function module is installed. [Install it if
+   needed](https://learn.microsoft.com/en-us/powershell/module/az.functions/get-azfunctionapp)
+   ```powershell
+   Get-Command Get-AzFunctionApp
+   ```
+   If not:
+   ```powershell
+   Install-Module -Name Az -Repository PSGallery -Scope CurrentUser -Force
    ```
 1. Ensure you have the desired Azure subscription selected.
    ```powershell

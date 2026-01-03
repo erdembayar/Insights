@@ -1,14 +1,13 @@
 {
   "Deployment": {
-    "Location": "West US",
-    "WorkerPlanCount": 2,
+    "Location": "West Europe",
+    "WorkerPlanCount": 1,
     "WorkerPlanLocations": [
-      "West US",
-      "West US 2"
+      "West Europe"
     ],
     "WorkerCountPerPlan": 1,
     "WorkerLogLevel": "Warning",
-    "WorkerSku": "S1"
+    "WorkerSku": "Y1"
   },
   "AppSettings": {
     "Shared": {

@@ -93,7 +93,7 @@ function Set-AadApp($token) {
 
 try {
     Write-Status "Updating the AAD app using an Az PowerShell token."
-    Set-AadApp($graphToken.Token)
+    Set-AadApp($graphToken)
 }
 catch {
     if ($_.Exception.Response.StatusCode -eq 403) {
